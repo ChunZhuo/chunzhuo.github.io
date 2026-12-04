@@ -1,12 +1,21 @@
 cv:
   name: Chunzhuo Zhang (张淳卓)
-  label: AI4Bio 研究者
-  email: zhangchunzhuo@aaib.pku.edu.cn
+  label: 计算机科学与技术博士研究生 · AI for Science
+  email: chunzhuoZhang2000@outlook.com
   location: ""
   image: ""
 
   sections:
     Education:
+      - institution: 哈尔滨工业大学（深圳）
+        location: 中国深圳
+        url: https://www.hitsz.edu.cn/
+        area: 计算机科学与技术
+        studyType: 博士研究生
+        start_date: 2026-09
+        highlights:
+          - "研究方向：AI for Science。"
+
       - institution: 瓦赫宁根大学与研究中心
         location: 荷兰瓦赫宁根
         url: https://www.wur.nl/
@@ -33,9 +42,12 @@ cv:
           - "猕猴桃茎尖超低温疗法脱毒研究，包括 RT-PCR 与植物组织培养。"
 
     Experience:
-      - company: 研究机构
+      - company: 北京大学成都前沿交叉生物技术研究院
+        location: 中国成都
+        url: https://aaib.pku.edu.cn/
         position: 生物基础模型设计
         start_date: 2024-10
+        end_date: 2026-08
         summary: 设计单细胞基础模型，并探索用于虚拟细胞建模的多模态融合方法。
         highlights:
           - "**单细胞基础模型 (53M / 300M / 600M / 2B)：** 使用观测数据与扰动数据进行 in-context learning，建模细胞群体层面的状态。从数据预处理、架构设计到下游评测搭建完整流程；基于 scGPT 进行改进，并在评测中优于 scGPT、Transcriptformer 和 UCE。"

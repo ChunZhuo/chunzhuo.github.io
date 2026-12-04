@@ -1,12 +1,21 @@
 cv:
   name: Chunzhuo Zhang (张淳卓)
-  label: AI4Bio
-  email: zhangchunzhuo@aaib.pku.edu.cn
+  label: Ph.D. student · AI for Science
+  email: chunzhuoZhang2000@outlook.com
   location: ""
   image: ""
 
   sections:
     Education:
+      - institution: Harbin Institute of Technology, Shenzhen
+        location: Shenzhen, China
+        url: https://en.hitsz.edu.cn/
+        area: Computer Science and Technology
+        studyType: Ph.D.
+        start_date: 2026-09
+        highlights:
+          - "Research focus: AI for Science."
+
       - institution: Wageningen University & Research
         location: Wageningen, Netherlands
         url: https://www.wur.nl/
@@ -33,10 +42,13 @@ cv:
           - Kiwifruit shoot-tip cryotherapy for virus elimination (RT-PCR, plant tissue culture).
 
     Experience:
-      - company: Research Institute
+      - company: Peking University Chengdu Academy for Advanced Interdisciplinary Biotechnologies
+        location: Chengdu, China
+        url: https://aaib.pku.edu.cn/en/
         position: Biological Foundation Model Design
         start_date: 2024-10
-        summary: Designing single-cell foundation models and exploring multi-modal fusion for virtual cell modeling.
+        end_date: 2026-08
+        summary: Designed single-cell foundation models and explored multi-modal fusion for virtual cell modeling.
         highlights:
           - "Designed new model architectures for modeling cell groups."
           - "Designed new context-based model tasks for biological exploration."
