@@ -67,6 +67,12 @@ layout: default
     <!-- Social -->
     {% if page.social %}
       <div class="social">
+        {% if site.data.socials.email %}
+          <p><a href="mailto:{{ site.data.socials.email | escape }}">{{ site.data.socials.email | escape }}</a></p>
+        {% endif %}
+        {% if site.data.socials.cv_pdf %}
+          <p><a href="{{ site.data.socials.cv_pdf | relative_url }}">{{ t.cv.download_pdf | default: 'Download PDF' }}</a></p>
+        {% endif %}
         <div class="contact-icons">{% social_links %}</div>
 
         <div class="contact-note">{{ t.footer.contact_note | default: site.contact_note }}</div>
